@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "sku": "KP-001-BLK-M",
+    "name": "Kaos Katun Premium",
+    "brand": "Cottonia",
+    "description": "Kaos pria berbahan katun 100%, adem dan tidak mudah luntur.",
+    "category": "Pakaian Pria",
+    "price": 89000,
+    "stock": 45,
+    "tags": ["katun", "nyaman", "sehari-hari"]
+  },
+  {
+    "id": 2,
+    "sku": "SS-003-WHT-42",
+    "name": "Sneakers Olahraga",
+    "brand": "RunFlex",
+    "description": "Sneakers ringan untuk jogging atau jalan santai. Sol EVA empuk.",
+    "category": "Sepatu Pria",
+    "price": 299000,
+    "stock": 20,
+    "tags": ["olahraga", "ringan", "nyaman"]
+  },
+  {
+    "id": 3,
+    "sku": "DW-004-BRN",
+    "name": "Dompet Kulit Asli",
+    "brand": "LeatherCraft",
+    "description": "Dompet wanita dari full grain leather, jahitan tangan.",
+    "category": "Aksesoris",
+    "price": 185000,
+    "stock": 15,
+    "tags": ["kulit asli", "elegan", "premium"]
+  },
+  {
+    "id": 4,
+    "sku": "RL-006-BLK",
+    "name": "Tas Ransel Laptop",
+    "brand": "TechPack",
+    "description": "Ransel tahan air dengan kompartemen terpisah untuk laptop 15 inci.",
+    "category": "Tas",
+    "price": 220000,
+    "stock": 25,
+    "tags": ["laptop", "tahan air", "ergonomis"]
+  },
+  {
+    "id": 5,
+    "sku": "JT-007-SLV",
+    "name": "Jam Tangan Analog Minimalis",
+    "brand": "Timeless",
+    "description": "Jam tangan stainless steel dengan dial putih bersih.",
+    "category": "Aksesoris",
+    "price": 350000,
+    "stock": 10,
+    "tags": ["minimalis", "formal", "stainless"]
+  },
+  {
+    "id": 6,
+    "sku": "KL-008-SLV",
+    "name": "Kalung Perak Minimalis",
+    "brand": "SilverLoom",
+    "description": "Kalung perak 925 dengan liontin geometris sederhana.",
+    "category": "Perhiasan",
+    "price": 275000,
+    "stock": 12,
+    "tags": ["perak", "hadiah", "elegan"]
+  },
+  {
+    "id": 7,
+    "sku": "JK-011-NAVY-XL",
+    "name": "Jaket Denim Pria",
+    "brand": "DenimCo",
+    "description": "Jaket denim klasik dengan detail jahitan kontras.",
+    "category": "Pakaian Pria",
+    "price": 295000,
+    "stock": 18,
+    "tags": ["denim", "jaket", "musim hujan"]
+  },
+  {
+    "id": 8,
+    "sku": "TS-012-PNK",
+    "name": "Tote Bag Kanvas",
+    "brand": "EcoCarry",
+    "description": "Tote bag ramah lingkungan dari kanvas daur ulang.",
+    "category": "Tas",
+    "price": 95000,
+    "stock": 40,
+    "tags": ["ramah lingkungan", "kasual", "sehari-hari"]
+  },
+  {
+    "id": 9,
+    "sku": "BL-013-GRY",
+    "name": "Botol Minum Stainless",
+    "brand": "HydroKeep",
+    "description": "Botol minum double wall stainless steel, tahan panas 12 jam.",
+    "category": "Aksesoris",
+    "price": 120000,
+    "stock": 70,
+    "tags": ["tahan panas", "eco-friendly", "portabel"]
+  },
+  {
+    "id": 10,
+    "sku": "SG-014-BLK",
+    "name": "Sarung Tangan Motor",
+    "brand": "RiderGear",
+    "description": "Sarung tangan motor full jari dengan pelindung knuckle.",
+    "category": "Aksesoris",
+    "price": 85000,
+    "stock": 22,
+    "tags": ["motor", "keselamatan", "anti-slip"]
+  },
+  {
+    "id": 11,
+    "sku": "KG-015-RED",
+    "name": "Kacamata Hitam Aviator",
+    "brand": "SunShield",
+    "description": "Kacamata hitam model aviator dengan lensa polarized.",
+    "category": "Aksesoris",
+    "price": 195000,
+    "stock": 28,
+    "tags": ["polarized", "UV protection", "modis"]
+  },
+  {
+    "id": 12,
+    "sku": "CJ-002-LTBLU-S",
+    "name": "Celana Jeans Stretch",
+    "brand": "DenimCo",
+    "description": "Celana jeans wanita dengan bahan stretch 98% katun + 2% elastane.",
+    "category": "Pakaian Wanita",
+    "price": 150000,
+    "stock": 30,
+    "tags": ["jeans", "stretch", "modis"]
+  },
+  {
+    "id": 13,
+    "sku": "TB-005-KHAKI",
+    "name": "Topi Bucket",
+    "brand": "UrbanHat",
+    "description": "Topi bucket katun lembut dengan jahitan rapi.",
+    "category": "Aksesoris",
+    "price": 65000,
+    "stock": 50,
+    "tags": ["kasual", "musim panas", "modis"]
+  },
+  {
+    "id": 14,
+    "sku": "SJ-009-BLK-41",
+    "name": "Sandal Jepit Santai",
+    "brand": "ComfyStep",
+    "description": "Sandal jepit dengan sol memory foam yang menyesuaikan bentuk kaki.",
+    "category": "Sandal Pria",
+    "price": 45000,
+    "stock": 60,
+    "tags": ["murah", "nyaman", "rumahan"]
+  },
+  {
+    "id": 15,
+    "sku": "KL-0010-WHT",
+    "name": "Kemeja Linen",
+    "brand": "BreezyWear",
+    "description": "Kemeja pria dari 100% linen alami, sangat adem dan menyerap keringat.",
+    "category": "Pakaian Pria",
+    "price": 175000,
+    "stock": 35,
+    "tags": ["linen", "adem", "musim panas"]
+  }
+]
